@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
-import { mapPin, logOut } from 'lucide-react'; // Wait, install lucide-react first? Yes, installed.
+import { MapPin, LogOut } from 'lucide-react'; // Wait, install lucide-react first? Yes, installed.
 import api from '@/services/api';
 import { supabase } from '@/services/supabase';
 import { QRCodeSVG } from 'qrcode.react';
